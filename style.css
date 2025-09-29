@@ -1,0 +1,93 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+	background-color: #f0f0f0;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+h1 {
+	text-align: center;
+	margin: 20px;
+}
+
+p {
+	text-align: center;
+	margin: 10px;
+	font-size: 18px;
+}
+
+main {
+
+	background-color: #fff;
+	border-radius: 8px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	padding: 20px;
+	max-width: 400px;
+	margin: auto;
+}
+
+main section {
+	margin-bottom: 20px;
+}
+
+#gameSection input {
+	width: 100%;
+	padding: 10px;
+	font-size: 16px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	margin: 10px auto;
+}
+
+#gameSection button {
+	width: 100%;
+	padding: 10px;
+	font-size: 16px;
+	background-color: #28a745;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	margin: 10px auto;
+	cursor: pointer;
+}
+
+#guessHistory {
+	text-align: center;
+	height: 100px;
+	overflow-y: auto;
+	border: 1px solid #ccc;
+	padding: 10px;
+	border-radius: 4px;
+	background-color: #f9f9f9;
+}
+
+#guessHistory ol {
+	/* list-style-type: none; */
+	padding: 0;
+	margin-top: 10px;
+}
+
+main hr {
+	border: none;
+	border-top: 1px solid #eee;
+	margin: 20px 0;
+}
+
+#resetSection button {
+	width: 100%;
+	padding: 10px;
+	font-size: 16px;
+	background-color: #dc3545;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	margin: 10px auto;
+	cursor: pointer;
+}
